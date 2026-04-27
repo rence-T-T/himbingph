@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "797005041591",
+    "project_id": "himbingph-22ded",
+    "storage_bucket": "himbingph-22ded.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797005041591:android:34b7b650ab5e795e5ea232",
+        "android_client_info": {
+          "package_name": "com.example.himbingph"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "797005041591-f03s4h0quihjh08eain0bd3c43nkdpaj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-cCDvK9by-9T0kTHifNz2LexGv5P2Vac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "797005041591-f03s4h0quihjh08eain0bd3c43nkdpaj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
